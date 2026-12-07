@@ -5,16 +5,17 @@ description: "I gather fragments of unfamiliar thoughts and technologies, assemb
 
 I gather fragments of unfamiliar thoughts and technologies, assemble them into strange shapes, and record the failures, obsessions and chance discoveries that bloom inside.
 
-**[CV (PDF)](/Hyesung_Kim_CV.pdf)** | [GitHub](https://github.com/hyesungKomet) | [Email](mailto:khsfun0312khsfun@gmail.com)
+**[Resume (KO)](/resume)** | **[CV (PDF)](/Hyesung_Kim_CV.pdf)** | [GitHub](https://github.com/hyesungKomet) | [Email](mailto:khsfun0312khsfun@gmail.com)
 
 ## Experience & Education
 
-- Jul 2025 - Present: Intern, HLILab
-- Jul 2025 - Present: Teaching Practicum, Bundang High School
+- May 2026 - Dec 2026: AI SW Maestro 17th, Team Libitum
+- Jul 2025 - Jun 2026: Undergraduate Researcher, HLILab
+- May 2025: Teaching Practicum, Bundang High School
 - Jan 2025 - Feb 2025: 6th Cohort Participant, LG Aimers
 - Jul 2024 - Oct 2024: Participant, Google Machine Learning Bootcamp
 - Mar 2022 - Dec 2023: System Development Unit, Republic of Korea Air Force
-- 2020 - Present: Bachelor of Computer Education, Sungkyunkwan University
+- 2020 - Feb 2027 (expected): Bachelor of Computer Education, Sungkyunkwan University
 
 ## Certifications
 

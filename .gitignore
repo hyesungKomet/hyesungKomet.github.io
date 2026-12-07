@@ -31,3 +31,7 @@ public/pagefind
 
 # docker compose
 compose.override.yaml
+
+# resume: private fields and generated files
+resume/private/
+resume/out/
